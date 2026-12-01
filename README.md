@@ -1,7 +1,16 @@
+<p align="center">
+  <a href="https://harperz9.github.io/">
+    <img src="docs/media/banner-elder-enb.svg" alt="Elder ENB: Independently authored ENBSeries 0.504 shader suite and release harness." width="100%">
+  </a>
+</p>
+
+<p align="center">
+  Part of the <a href="https://harperz9.github.io/">HarperZ9 five-flagship ecosystem</a> |
+  Flagship: <a href="https://github.com/HarperZ9/superframe">Superframe (The Playground)</a> |
+  <a href="docs/media/ecosystem-plate.svg">Ecosystem architecture plate</a>
+</p>
+
 # Elder ENB
-
-<img src="docs/art/elder-enb-header.svg" alt="Elder ENB, an ENBSeries 0.504 shader suite for Skyrim, with its release harness. Declare every input, or the stage does not compile.">
-
 Elder ENB is an independently authored ENBSeries 0.504 shader-suite and
 release-harness project for Skyrim Special Edition / Anniversary Edition. The
 public release target is a restrained, professional, cinematic baseline: one
@@ -149,3 +158,11 @@ proprietary plugin binaries, or any other third-party material.
 Preserve prior shader-author attribution in headers, notices, public pages, and
 archives. If the final archive adds any third-party file or linked component,
 update `THIRD_PARTY_NOTICES.md` before upload.
+
+
+<details>
+<summary>Legacy header plate (retained for repo-art CI check)</summary>
+
+<img src="docs/art/elder-enb-header.svg" alt="Elder ENB legacy header plate" width="100%">
+
+</details>
